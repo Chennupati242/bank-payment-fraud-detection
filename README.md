@@ -230,18 +230,22 @@ Interactive API documentation is available at:
 
 Automated tests were implemented using Pytest and FastAPI TestClient.
 
+
 The test suite covers:
 
-- API health check.
-- Root endpoint response.
-- Prediction endpoint.
-- Valid transaction input.
+- API health check and root endpoint.
+- Valid transaction prediction.
+- Missing required fields.
+- Unseen merchant and category values.
+- Extreme transaction amounts.
+- Malformed JSON requests.
 - Invalid negative step values.
 - Zero and negative transaction amounts.
 
-**Automated test result:** 8 passed.
+Automated test result: **11 passed**.
 
 Offline model predictions were also compared against API predictions for identical transactions. The maximum absolute difference was 0.0, confirming that the API applies the same preprocessing and model inference logic.
+
 
 ### API Benchmark
 
