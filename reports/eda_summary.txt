@@ -1,0 +1,39 @@
+BANKSIM EXPLORATORY DATA ANALYSIS
+
+Dataset shape: (594643, 10)
+Fraud counts:
+fraud
+0    587443
+1      7200
+Name: count, dtype: int64
+
+Fraud percentages:
+fraud
+0    98.789189
+1     1.210811
+Name: proportion, dtype: float64
+
+Amount statistics:
+          count        mean         std   min     25%      50%       75%      max
+fraud                                                                            
+0      587443.0   31.847230   31.470876  0.00   13.59   26.610   41.8950  2144.86
+1        7200.0  530.926551  835.587112  0.03  159.98  319.175  548.9775  8329.96
+
+Fraud by category:
+                         total_transactions  fraud_transactions  fraud_rate
+category                                                                   
+'es_leisure'                            499                 474   94.989980
+'es_travel'                             728                 578   79.395604
+'es_sportsandtoys'                     4002                1982   49.525237
+'es_hotelservices'                     1744                 548   31.422018
+'es_otherservices'                      912                 228   25.000000
+'es_home'                              1986                 302   15.206445
+'es_health'                           16133                1696   10.512614
+'es_tech'                              2370                 158    6.666667
+'es_wellnessandbeauty'                15086                 718    4.759380
+'es_hyper'                             6098                 280    4.591669
+'es_barsandrestaurants'                6373                 120    1.882944
+'es_fashion'                           6454                 116    1.797335
+'es_contents'                           885                   0    0.000000
+'es_food'                             26254                   0    0.000000
+'es_transportation'                  505119                   0    0.000000
